@@ -34,7 +34,7 @@ Gemäss den Vorgaben haben wir folgende Technologien eingesetzt:
 * **Frontend:** React (Vite)
 * **Routing:** React Router DOM (Single Page Application)
 * **Styling:** CSS (Custom Styling)
-* **Prototyping:** Excalidraw (https://excalidraw.com/#room=12c03715119ae5bdd58b,-kX9gjDEm0QXa0rm8uHQWg)
+* **Prototyping:** Excalidraw [Link zu Excalidraw](https://excalidraw.com/#room=12c03715119ae5bdd58b,-kX9gjDEm0QXa0rm8uHQWg)
 
 ---
 
