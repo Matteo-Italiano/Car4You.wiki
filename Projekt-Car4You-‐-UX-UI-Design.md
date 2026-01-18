@@ -5,13 +5,11 @@ Dieses Repository dokumentiert die Entwicklung eines benutzerfreundlichen Online
 
 ## 📋 Projekt-Steckbrief
 
-| Kategorie | Details |
-| :--- | :--- |
 | **Projektname** | Car4You - Fahrzeug-Mietformular |
-| **Modul** | 322 - Softwareentwicklung (Projekt) |
+| **Modul** | 322 - UI-UX (Projekt) |
 | **Schule** | Berufsbildungsschule Winterthur (BBW) |
-| **Lehrperson** | Rinaldo Lanza |
-| **Team** | Partnerarbeit (Namen hier einfügen) |
+| **Lehrperson** | Henry Jörg |
+| **Team** | Partnerarbeit (Erë-Blin + Matteo) |
 | **Datum** | 2025/2026 |
 
 ---
