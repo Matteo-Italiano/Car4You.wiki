@@ -7,7 +7,7 @@
   </p>
   <p>
     <a href="Home">Startseite</a> • 
-    <a href="https://github.com/DEIN-REPO-LINK">GitHub Repository</a> • 
+    <a href="https://github.com/Matteo-Italiano/Car4You/">GitHub Repository</a> • 
     <a href="5.-Usability-Test">Usability Test</a>
   </p>
   <p><sub>© 2026 Car4You Project</sub></p>
