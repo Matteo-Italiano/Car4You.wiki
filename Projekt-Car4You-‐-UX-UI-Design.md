@@ -41,19 +41,19 @@ Gemäss den Vorgaben haben wir folgende Technologien eingesetzt:
 ## 📚 Wiki-Inhalt (Navigation)
 Hier findest du die Dokumentation zu den einzelnen Projektschritten:
 
-### [1. Analyse & Benchmarking](LINK_ZUR_SEITE_1)
+### [1. Analyse & Benchmarking](https://github.com/Matteo-Italiano/Car4You/wiki/1.-Analyse)
 Wir haben bestehende Lösungen (Sixt, Hertz) analysiert, um Best Practices für unser Design zu finden.
 
-### [2. Design & Personas](LINK_ZUR_SEITE_2)
+### [2. Design & Personas](https://github.com/Matteo-Italiano/Car4You/wiki/2.-Design-&-Personas)
 Hier stellen wir unsere Zielgruppen ("Markus" und "Lena") vor und zeigen die Wireframes (Skizzen) unserer Anwendung.
 
-### [3. Technische Umsetzung](LINK_ZUR_SEITE_3)
+### [3. Technische Umsetzung](https://github.com/Matteo-Italiano/Car4You/wiki/3.-Technische-Umsetzung)
 Detaillierte Beschreibung unseres React-Codes, der Komponenten-Struktur und wie wir Herausforderungen (z. B. den Budget-Slider) gelöst haben.
 
-### [4. Variantenvergleich](LINK_ZUR_SEITE_4)
+### [4. Variantenvergleich](https://github.com/Matteo-Italiano/Car4You/wiki/4.-Variantenvergleich)
 Ein Vergleich zweier UI-Komponenten, um die beste UX-Lösung zu ermitteln.
 
-### [5. Usability-Test](LINK_ZUR_SEITE_5)
+### [5. Usability-Test](https://github.com/Matteo-Italiano/Car4You/wiki/5.-Usability-Test)
 Ergebnisse aus dem Testing mit einer anderen Gruppe und daraus abgeleitete Verbesserungen.
 
 ---
